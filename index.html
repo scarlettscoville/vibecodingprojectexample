@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GPA Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <h1>Student GPA Calculator</h1>
+      <p>Enter your current courses, credits, and grades to calculate your GPA.</p>
+    </header>
+
+    <section class="calculator-card">
+      <table class="grade-table" aria-label="Course grade inputs">
+        <thead>
+          <tr>
+            <th>Course</th>
+            <th>Credits</th>
+            <th>Grade</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="courseRows"></tbody>
+      </table>
+
+      <div class="controls">
+        <button id="addCourseBtn" type="button">Add Course</button>
+        <button id="calculateBtn" type="button">Calculate GPA</button>
+      </div>
+
+      <div class="results" aria-live="polite">
+        <p id="resultText">Your GPA will appear here.</p>
+      </div>
+    </section>
+
+    <section class="notes">
+      <h2>How to use</h2>
+      <ol>
+        <li>Add each course with its name, credit hours, and grade.</li>
+        <li>You can type a letter grade (A, B+, etc.) or numeric grade (0-100).</li>
+        <li>Click <strong>Calculate GPA</strong> to see your weighted grade point average.</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

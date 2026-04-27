@@ -1,0 +1,153 @@
+:root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --text: #1b2431;
+  --muted: #5f6d7a;
+  --primary: #4b7bec;
+  --primary-soft: #e0ebff;
+  --border: #d6dde8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #eef3fb 0%, #f8fafc 100%);
+  color: var(--text);
+}
+
+.app-shell {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+header p {
+  margin: 0.75rem auto 0;
+  color: var(--muted);
+  max-width: 620px;
+}
+
+.calculator-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 45px rgba(69, 90, 100, 0.08);
+}
+
+.grade-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.grade-table th,
+.grade-table td {
+  padding: 0.9rem 0.8rem;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.grade-table thead {
+  background: #f3f6fb;
+}
+
+.grade-table th {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.grade-table tr:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+}
+
+.grade-table input,
+.grade-table select {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.75rem 0.85rem;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.grade-table button {
+  border: none;
+  background: transparent;
+  color: #ef5350;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.controls button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#addCourseBtn {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+#calculateBtn {
+  background: var(--primary);
+  color: #fff;
+}
+
+.results {
+  padding: 1rem 1rem 0;
+}
+
+#resultText {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.1rem;
+}
+
+.notes {
+  margin-top: 1.75rem;
+  color: var(--muted);
+}
+
+.notes h2 {
+  margin-bottom: 0.6rem;
+}
+
+.notes ol {
+  padding-left: 1.3rem;
+}
+
+@media (max-width: 640px) {
+  .grade-table th,
+  .grade-table td {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+}
